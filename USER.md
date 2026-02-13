@@ -14,7 +14,10 @@ _Learn about the person you're helping. Update this as you go._
 
 ## Context
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+- Ray 所在企业专注：智能称重、WMS、数字化。
+- 主要服务对象：食品工厂；未来计划借助智能称重能力拓展到更多工业领域。
+- 系统技术框架：以 Odoo16 为主。
+- 已有成熟智能秤产品：采集产品信息、称重信息、人员信息，用于计算产量和人员工资等。
 
 ---
 
