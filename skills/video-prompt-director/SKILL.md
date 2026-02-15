@@ -46,7 +46,16 @@ Write and update files in:
 
 When feedback arrives, update the related script/prompt and log the change reason in `Video/analysis/`.
 
+## Feedback Protocol (mandatory)
+
+- Ask Ray for full performance data after each video if not provided proactively.
+- Produce a full review report every video in early stage.
+- Keep iteration cadence as: every video -> until pattern stabilizes -> then extend cycle.
+
 ## References
 
+- Use `references/objective-priority.md` for business priority decisions.
+- Use `references/realism-checklist.md` for scene/action realism checks.
 - Use `references/prompt-template.md` for the standard generation template.
 - Use `references/iteration-rules.md` for feedback-to-improvement rules.
+- Use `references/review-template.md` for full post-publication report format.
